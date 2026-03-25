@@ -1,0 +1,16 @@
+// ============================================
+// Ba Zi Shadow & Glow System
+// Gold-tinted glows for accent states
+// ============================================
+
+// Glow colour inherits from Metal
+$bazi-glow-color: $bazi-metal !default;
+
+// Glow intensities (alpha values)
+$bazi-glow-alpha: 0.15 !default;
+$bazi-glow-hover-alpha: 0.25 !default;
+$bazi-glow-subtle-alpha: 0.1 !default;
+$bazi-glow-intense-alpha: 0.3 !default;
+
+// Fire glow for dynamic/click states
+$bazi-fire-glow-color: $bazi-fire !default;

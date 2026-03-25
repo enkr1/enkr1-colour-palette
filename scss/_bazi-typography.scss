@@ -1,0 +1,17 @@
+// ============================================
+// Ba Zi Typography Scale
+// Shared weight and rhythm values across all ENKR projects
+// ============================================
+
+// Font weights — identical across all sites
+$bazi-weight-light: 300 !default;
+$bazi-weight-normal: 400 !default;
+$bazi-weight-medium: 500 !default;
+$bazi-weight-semibold: 600 !default;
+$bazi-weight-bold: 700 !default;
+
+// Line heights — shared rhythm
+$bazi-lh-tight: 1.2 !default;
+$bazi-lh-snug: 1.4 !default;
+$bazi-lh-normal: 1.6 !default;
+$bazi-lh-relaxed: 1.8 !default;

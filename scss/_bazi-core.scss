@@ -1,0 +1,33 @@
+// ============================================
+// Ba Zi Core Palette — 金渊映日
+// Metal generates Water, Fire transforms to Metal
+// ============================================
+//
+// Philosophy:
+//   水为体 (Water as foundation)
+//   火为用 (Fire as application)
+//   金为桥 (Metal as bridge)
+//
+// Day Master: 壬水 (Ren Water) — weak
+// Favourable: 金 (Metal), 水 (Water)
+// Use carefully: 火 (Fire) — wealth star
+//
+// Each site expresses these energies as a "mood".
+// Override any $bazi-* variable BEFORE importing to set your mood.
+// ============================================
+
+// 金 Metal — the bridge element (accent, CTAs, hovers)
+$bazi-metal: #C9A882 !default;
+$bazi-metal-dark: #B89968 !default;
+$bazi-metal-light: #E8C8A0 !default;
+$bazi-metal-subtle-alpha: 0.20 !default;
+
+// 水 Water — the foundation (backgrounds, depth)
+$bazi-water: #1E4B8C !default;
+$bazi-water-dark: #19437B !default;
+$bazi-water-light: #5B8FD9 !default;
+$bazi-water-subtle-alpha: 0.08 !default;
+
+// 火 Fire — the transformer (dynamic elements, click states)
+$bazi-fire: #F59E0B !default;
+$bazi-fire-glow-alpha: 0.25 !default;

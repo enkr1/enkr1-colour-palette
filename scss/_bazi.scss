@@ -1,0 +1,13 @@
+// ============================================
+// Ba Zi Design Tokens — Entry Point
+// Import this file after declaring your overrides.
+//
+// Usage:
+//   $bazi-metal: #E8A848;        // your mood
+//   @import 'bazi/scss/bazi';    // defaults skipped
+// ============================================
+
+@import 'bazi-typography';
+@import 'bazi-core';
+@import 'bazi-glass';
+@import 'bazi-shadows';
